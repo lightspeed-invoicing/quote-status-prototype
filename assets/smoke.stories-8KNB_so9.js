@@ -1,0 +1,3 @@
+import{n as e}from"./chunk-DnJy8xQt.js";import{t}from"./jsx-runtime-D61dOsBL.js";import{F as n,t as r}from"./index.es-BAAAKIlE.js";var i,a,o,s;e((()=>{r(),i=t(),a={title:`Smoke/DesignSystem`,component:n,tags:[`autodocs`]},o={render:()=>(0,i.jsx)(n,{children:`Healthy`})},o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  render: () => <Button>Healthy</Button>
+}`,...o.parameters?.docs?.source}}},s=[`ButtonPrimitive`]}))();export{o as ButtonPrimitive,s as __namedExportsOrder,a as default};

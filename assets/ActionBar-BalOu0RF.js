@@ -1,0 +1,8 @@
+import{n as e}from"./chunk-DnJy8xQt.js";import{t}from"./jsx-runtime-D61dOsBL.js";function n({description:e,actions:t}){return(0,r.jsx)(`div`,{className:`shrink-0 bg-neutral-edge`,style:{height:a},"data-testid":`action-bar`,children:(0,r.jsx)(`div`,{className:`flex h-full items-center`,style:{paddingLeft:i,paddingRight:i},children:(0,r.jsxs)(`div`,{className:`flex h-full items-center justify-between gap-4`,style:{marginLeft:`auto`,marginRight:`auto`,width:`100%`,maxWidth:o},children:[e!==void 0&&e!==``&&e!==null?(0,r.jsx)(`p`,{className:`typography-body-sm text-neutral-default truncate min-w-0`,"data-testid":`action-bar-description`,children:e}):(0,r.jsx)(`span`,{}),t==null?null:(0,r.jsx)(`div`,{className:`flex items-center gap-2 shrink-0`,"data-testid":`action-bar-actions`,children:t})]})})})}var r,i,a,o,s=e((()=>{r=t(),i=40,a=76,o=1100,n.__docgenInfo={description:``,methods:[],displayName:`ActionBar`,props:{description:{required:!1,tsType:{name:`ReactNode`},description:`Left-aligned guidance text. Tells the merchant what they should be
+doing in the current state of the page (e.g. for a draft quote:
+"Draft saved automatically – Assign a customer, add items and share
+this quote when ready."). Accepts rich content such as a bold lead-in.
+Omit (or pass an empty string) when the bar should hold only
+actions or render empty.`},actions:{required:!1,tsType:{name:`ReactNode`},description:`Right-aligned action slot. Typically one or more UC \`<Button>\`s.
+When omitted, the bar renders the description (or empty grey
+strip) only.`}}}}));export{s as n,n as t};
