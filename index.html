@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual conversion test</title>
+<title>Quote status prototype</title>
 <style>
   html, body { margin: 0; height: 100%; }
   body {
@@ -14,6 +14,11 @@
   main { display: flex; flex-direction: column; align-items: center; gap: 24px; }
   h1 { margin: 0; font-size: 32px; line-height: 40px; font-weight: 700; }
   .versions { display: flex; gap: 16px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px; align-items: center; min-width: 220px; }
+  .card h2 { margin: 0; font-size: 18px; }
+  .card a.primary { background: #3a13fa; border-color: #3a13fa; color: #fff; }
+  .card a.primary:hover { background: #2f0fd0; }
+  p { margin: 0; color: #69696d; font-size: 14px; }
   a {
     display: inline-flex; align-items: center; justify-content: center;
     height: 44px; padding: 0 22px; border-radius: 8px;
@@ -26,10 +31,19 @@
 </head>
 <body>
 <main>
-  <h1>Manual conversion test</h1>
+  <h1>Quote status prototype</h1>
+  <p>Start a guided test to walk a participant through the tasks, or explore freely.</p>
   <div class="versions">
-    <a href="iframe.html?id=prototype-status-flow-a--prototype&amp;viewMode=story">Version 1</a>
-    <a href="iframe.html?id=prototype-status-flow-a--prototype-v-2&amp;viewMode=story">Version 2</a>
+    <div class="card">
+      <h2>Version A</h2>
+      <a class="primary" href="iframe.html?id=prototype-status-flow-a--prototype&amp;viewMode=story&amp;guided=1">Start guided test</a>
+      <a href="iframe.html?id=prototype-status-flow-a--prototype&amp;viewMode=story">Explore</a>
+    </div>
+    <div class="card">
+      <h2>Version B</h2>
+      <a class="primary" href="iframe.html?id=prototype-status-flow-a--prototype-v-2&amp;viewMode=story&amp;guided=1">Start guided test</a>
+      <a href="iframe.html?id=prototype-status-flow-a--prototype-v-2&amp;viewMode=story">Explore</a>
+    </div>
   </div>
 </main>
 </body>
